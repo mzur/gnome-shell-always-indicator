@@ -1,12 +1,11 @@
 UUID=always-indicator@martin.zurowietz.de
 
-default: clean schemas zip
+.PHONY: default clean zip
+
+default: clean zip
 
 clean:
-	find -name 'gschemas.compiled' -o -name $(UUID).zip -delete
+	rm -f $(UUID).zip
 
 zip:
 	cd $(UUID) && zip -r ../$(UUID).zip *
-
-schemas:
-	find -name 'schemas' -type d -exec glib-compile-schemas {} \;

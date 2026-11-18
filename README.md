@@ -10,6 +10,10 @@ GNOME shell extension to always show the new messages indicator on new messages.
 
 The easiest way to install this extension is via the [GNOME Shell Extensions](https://extensions.gnome.org/extension/2594/always-indicator/) website.
 
+To install manually, download `always-indicator@martin.zurowietz.de.zip` from the latest [release](https://github.com/mzur/gnome-shell-always-indicator/releases) and run `gnome-extensions install always-indicator@martin.zurowietz.de.zip`.
+
+You can also build the ZIP from source by cloning this repository and running `make`.
+
 ## Features
 
 - New message indicator is always shown if there are notifications
